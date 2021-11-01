@@ -39,12 +39,12 @@ No such dependencies identified yet, this section might be updated as the projec
 * Client application
 
 # Shared Material
-The wiki page for the [basic Yocto image build](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Build-basic-YOCTO-image-for-RaspberryPi).
+The wiki page for the [basic Yocto image build](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Build-basic-YOCTO-image-for-RaspberryPi)
 
 # Source Code Organization
-Yocto Repository will be hosted at [Yocto Repository](https://github.com/cu-ecen-aeld/final-project-Rishab-Shah).
+Yocto Repository will be hosted at [Yocto Repository](https://github.com/cu-ecen-aeld/final-project-Rishab-Shah)
 
-Application code will be hosted at [Application Repository](https://github.com/cu-ecen-aeld/final-project-DhruvHMehta).
+Application code will be hosted at [Application Repository](https://github.com/cu-ecen-aeld/final-project-DhruvHMehta)
 
 # Group Overview
 
@@ -60,4 +60,4 @@ Rishab Shah:
 * Ultrasonic sensor integration
 
 # Schedule Page
-[Link to Schedule Page]()
+[Link to Schedule Page](https://github.com/cu-ecen-aeld/final-project-DhruvHMehta/wiki/Final-Project-Schedule-Page)
