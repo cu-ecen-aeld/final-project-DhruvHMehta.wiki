@@ -1,8 +1,5 @@
 This page is a template for final project related scheduling tasks
 
-## Helpful markdown links:
-[organizing-information-with-tables](https://help.github.com/en/articles/organizing-information-with-tables)
-
 ## Status Icons
 Please use these status icons for the status column:
 
@@ -17,5 +14,5 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status        | Owner            | Issue Link       |
 | ---------------- | ------------- | ---------------- | ---------------- |
-| Sprint 1         | :x:           | Rishab           | [Yocto Environment Setup](https://github.com/cu-ecen-aeld/final-project-DhruvHMehta/issues/1) |
-| Sprint 1         | :x:           | Dhruv            | [GPIO Driver Configuration](https://github.com/cu-ecen-5013/final-project-Rishab-Shah/issues/2) |
+| Sprint 1         | :x:           | Rishab           | [Yocto Environment Setup](https://github.com/cu-ecen-aeld/final-project-Rishab-Shah/issues/1) |
+| Sprint 1         | :x:           | Dhruv            | [GPIO Driver Configuration](https://github.com/cu-ecen-5013/final-project-DhruvHMehta/issues/1) |
