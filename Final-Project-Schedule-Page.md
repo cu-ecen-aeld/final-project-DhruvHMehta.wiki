@@ -15,4 +15,4 @@ Please use these status icons for the status column:
 | Target Milestone | Status        | Owner            | Issue Link       |
 | ---------------- | ------------- | ---------------- | ---------------- |
 | Sprint 1         | :x:           | Rishab           | [Yocto Environment Setup](https://github.com/cu-ecen-aeld/final-project-Rishab-Shah/issues/1) |
-| Sprint 1         | :x:           | Dhruv            | [GPIO Driver Configuration](https://github.com/cu-ecen-5013/final-project-DhruvHMehta/issues/1) |
+| Sprint 1         | :x:           | Dhruv            | [GPIO Driver Configuration](https://github.com/cu-ecen-aeld/final-project-DhruvHMehta/issues/1) |
