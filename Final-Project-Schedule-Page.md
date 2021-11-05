@@ -12,7 +12,7 @@ Please use these status icons for the status column:
 :red_circle: Blocked (Issue should include DoD and contain link to blocker)
 
 ## Project Backlog
-| Target Milestone | Status        | Owner            | Issue Link       |
-| ---------------- | ------------- | ---------------- | ---------------- |
-| Sprint 1         | :x:           | Rishab           | [Yocto Environment Setup](https://github.com/cu-ecen-aeld/final-project-Rishab-Shah/issues/1) |
-| Sprint 1         | :x:           | Dhruv            | [GPIO Driver Configuration](https://github.com/cu-ecen-aeld/final-project-DhruvHMehta/issues/1) |
+| Target Milestone | Status            | Owner         | Issue Link       |
+| ---------------- | -------------     | --------------| ---------------- |
+| Sprint 1         | :heavy_plus_sign: | Rishab        | [Yocto Environment Setup](https://github.com/cu-ecen-aeld/final-project-Rishab-Shah/issues/1) |
+| Sprint 1         | :heavy_plus_sign: | Dhruv         | [GPIO Driver Configuration](https://github.com/cu-ecen-aeld/final-project-DhruvHMehta/issues/1) |
