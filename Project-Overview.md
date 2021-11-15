@@ -27,7 +27,8 @@ Raspberry Pi 3B+ will be used.
 Two such boards will be required, one is checked-out by Dhruv, the other one will be checked-out by Rishab from the department.
 
 # Open Source Projects Used
-No such dependencies identified yet, this section might be updated as the project progresses.
+[Yocto](https://www.yoctoproject.org/) will be used for the build environment. Dunfell release is chosen as it is a LTS.  
+[libgpiod](https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git/) Library used to interface with the gpiochip0 character device driver.
 
 # Previously Discussed Content
 * Yocto build system from Assignment 6 will be referenced to understand and implement the same for the Raspberry Pi.

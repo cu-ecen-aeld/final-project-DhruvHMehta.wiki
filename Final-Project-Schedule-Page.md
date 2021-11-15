@@ -17,5 +17,5 @@ Please use these status icons for the status column:
 | Sprint 1         | :heavy_check_mark:| Rishab        | [Yocto Environment Setup](https://github.com/cu-ecen-aeld/final-project-Rishab-Shah/issues/1) |
 | Sprint 1         | :heavy_check_mark:| Dhruv         | [GPIO Driver Configuration](https://github.com/cu-ecen-aeld/final-project-DhruvHMehta/issues/1) |
 | Sprint 2         | :heavy_check_mark:               | Rishab        | [I2C user-space driver interfacing with temperature sensor](https://github.com/cu-ecen-aeld/final-project-Rishab-Shah/issues/2) |
-| Sprint 2         | :heavy_check_mark:               | Dhruv         | [Complete GPIO Sensor Interfacing](https://github.com/cu-ecen-aeld/final-project-DhruvHMehta/issues/2) |
+| Sprint 2         | :heavy_check_mark:               | Dhruv         | [Complete Ultrasonic Sensor Interfacing](https://github.com/cu-ecen-aeld/final-project-DhruvHMehta/issues/2) |
 
