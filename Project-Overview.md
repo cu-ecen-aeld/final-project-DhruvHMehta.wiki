@@ -52,13 +52,14 @@ Application code will be hosted at [Application Repository](https://github.com/c
 ## Team project members:
 Dhruv Mehta:
 * GPIO Configuration in Yocto
-* Client application and build
 * Ultrasonic sensor integration
+* Server code to send temperature and ultrasonic data
 
 Rishab Shah:
 * Yocto build
 * I2C Configuration in Yocto
 * Temperature sensor integration
+* Client application and build
 
 # Schedule Page
 [Link to Schedule Page](https://github.com/cu-ecen-aeld/final-project-DhruvHMehta/wiki/Final-Project-Schedule-Page)
