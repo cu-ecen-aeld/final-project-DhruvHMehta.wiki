@@ -24,7 +24,7 @@ Yocto will be used as the build system for both devices.
 
 # Hardware Platform
 Raspberry Pi 3B+ will be used.  
-Two such boards will be required, one is checked-out by Dhruv, the other one will be checked-out by Rishab from the department.
+Two such boards will be required, one is checked-out by Dhruv, the other one is checked-out by Rishab.
 
 # Open Source Projects Used
 [Yocto](https://www.yoctoproject.org/) will be used for the build environment. Dunfell release is chosen as it is a LTS.  
