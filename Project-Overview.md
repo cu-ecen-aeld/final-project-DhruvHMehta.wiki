@@ -54,6 +54,7 @@ Dhruv Mehta:
 * GPIO Configuration in Yocto
 * Ultrasonic sensor integration
 * Server code to send temperature and ultrasonic data
+* IPC mechanism to send data from sensor program to server program
 
 Rishab Shah:
 * Yocto build

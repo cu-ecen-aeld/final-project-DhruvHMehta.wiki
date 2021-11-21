@@ -18,6 +18,6 @@ Please use these status icons for the status column:
 | Sprint 1         | :heavy_check_mark:| Dhruv         | [GPIO Driver Configuration](https://github.com/cu-ecen-aeld/final-project-DhruvHMehta/issues/1) |
 | Sprint 2         | :heavy_check_mark:               | Rishab        | [I2C user-space driver interfacing with temperature sensor](https://github.com/cu-ecen-aeld/final-project-Rishab-Shah/issues/2) |
 | Sprint 2         | :heavy_check_mark:               | Dhruv         | [Complete Ultrasonic Sensor Interfacing](https://github.com/cu-ecen-aeld/final-project-DhruvHMehta/issues/2) |
-| Sprint 3         | :heavy_plus_sign: | Rishab        | [Client Code Development and Integration](https://github.com/cu-ecen-aeld/final-project-Rishab-Shah/issues/3) |
-| Sprint 3         | :heavy_plus_sign: | Dhruv         | [Server Code Development and Integration](https://github.com/cu-ecen-aeld/final-project-DhruvHMehta/issues/3) |
+| Sprint 3         | :heavy_check_mark: | Rishab        | [Client Code Development and Integration](https://github.com/cu-ecen-aeld/final-project-Rishab-Shah/issues/3) |
+| Sprint 3         | :heavy_check_mark: | Dhruv         | [Server Code Development and Integration](https://github.com/cu-ecen-aeld/final-project-DhruvHMehta/issues/3) |
 
