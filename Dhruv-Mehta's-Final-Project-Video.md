@@ -3,7 +3,7 @@
 This page provide's an overview of Dhruv Mehta's contribution to the AESD Final Project - Health Monitoring System
 
 # Video Outline
-See [Video Link](https://drive.google.com/file/d/1IdYsWeQYEXWdadrZoDtOeMx-LhhMsmoG/view?usp=sharing)
+See [Video Link](https://drive.google.com/file/d/16cXg5yuat7r6aGQLh2p1hd9Du661eX2h/view?usp=sharing)
 
 The video demonstrates:
 * Interfacing the ultrasonic sensor using libgpiod library.
