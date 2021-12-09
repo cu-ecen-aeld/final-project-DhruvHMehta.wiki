@@ -62,7 +62,7 @@ Rishab Shah:
 * Temperature sensor integration
 * Client application and data processing
 
-# Project Demo Pages
+# Student Video Demos
 [Dhruv Mehta's Demo Page](https://github.com/cu-ecen-aeld/final-project-DhruvHMehta/wiki/Dhruv-Mehta's-Final-Project-Video)  
 [Rishab Shah's Demo Page](https://github.com/cu-ecen-aeld/final-project-Rishab-Shah/wiki/Rishab's-final-Project-video)
 
