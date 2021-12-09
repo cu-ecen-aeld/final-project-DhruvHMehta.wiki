@@ -60,7 +60,11 @@ Rishab Shah:
 * Yocto build
 * I2C Configuration in Yocto
 * Temperature sensor integration
-* Client application and build
+* Client application and data processing
+
+# Project Demo Pages
+[Dhruv Mehta's Demo Page](https://github.com/cu-ecen-aeld/final-project-DhruvHMehta/wiki/Dhruv-Mehta's-Final-Project-Video)  
+[Rishab Shah's Demo Page](https://github.com/cu-ecen-aeld/final-project-Rishab-Shah/wiki/Rishab's-final-Project-video)
 
 # Schedule Page
 [Link to Schedule Page](https://github.com/cu-ecen-aeld/final-project-DhruvHMehta/wiki/Final-Project-Schedule-Page)
